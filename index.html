@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUATE STORE LLC</title>
+<meta name="claude:search" content="Company website for GUATE STORE LLC, a Brooklyn, New York company that makes the JMIX music app and sells products on Amazon. Visitors read about JMIX features (AI track separation, key and speed, sheet music, learning 16 instruments, chords, VST3 plugin), the company's products, its story and contact details, in Spanish or English. Dark plum dusk design with gold accents and an illustrated hero of Guatemalan volcanoes behind a phone showing colored track waveforms. Also called a business homepage or landing page.">
+<meta name="description" content="GUATE STORE LLC — creadores de JMIX, la app para separar pistas con IA, practicar y aprender música. Brooklyn, Nueva York.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f24;--bg2:#231431;--card:#2b1a3b;--ink:#f8f0e7;--muted:#cdbbd3;--line:rgba(255,255,255,.12);--mag:#e5487f;--gold:#f3c14f;--sky:#7fc8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:700;line-height:1.08;margin:0;color:var(--ink)}
+h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:21px;font-weight:600}
+p{margin:0}
+html:not(.en) .en,html.en .es{display:none!important}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+/* barra */
+header{position:sticky;top:0;z-index:5;background:rgba(26,15,36,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:18px;max-width:1240px;margin-inline:auto;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.02em;margin-right:auto}
+.logo b{font-family:Fraunces,Georgia,serif;font-size:20px;letter-spacing:.04em}
+.logo small{color:var(--gold);font-size:12px;font-weight:600}
+nav .links{display:flex;gap:20px}
+nav .links a{text-decoration:none;color:var(--muted);font-size:15px}
+nav .links a:hover{color:var(--ink)}
+.lang{min-height:44px;min-width:56px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.lang:focus-visible,.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:760px){nav .links{display:none}}
+/* portada */
+.hero{background:linear-gradient(180deg,#1a0f24 0%,#2a1338 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);margin-top:20px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.main{background:var(--gold);color:#22122e}
+.btn.ghost{border:1px solid rgba(255,255,255,.28);color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;color:var(--muted);font-size:14.5px}
+.facts b{color:var(--ink);font-weight:600}
+.art{border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.art svg{display:block;width:100%;height:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1}}
+/* JMIX */
+.jmix{background:var(--bg2)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:40px}
+.head p{color:var(--muted);font-size:17px}
+.tag{display:inline-block;margin-bottom:14px;padding:6px 12px;border-radius:999px;background:rgba(243,193,79,.14);color:var(--gold);font-size:14px;font-weight:600}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.feat h3{margin:16px 0 8px}
+.feat p{color:var(--muted);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;color:#1a0f24}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.07)}
+@media(max-width:980px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.feats{grid-template-columns:minmax(0,1fr)}}
+.soon{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;color:var(--muted)}
+.soon b{color:var(--ink)}
+/* cifras */
+.nums{background:var(--mag);color:#fff}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.nums strong{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(40px,5vw,62px);line-height:1}
+.nums span{display:block;margin-top:8px;font-size:15.5px;opacity:.92}
+@media(max-width:700px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* productos y nosotros */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.two p{color:var(--muted);margin-top:16px;font-size:17px}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--gold)}
+.about{background:var(--bg2)}
+.quote{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.3;color:var(--ink)}
+/* contacto */
+.contact .box{background:linear-gradient(135deg,#3a1846,#5b1f4f);border-radius:28px;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.contact .box p{color:#ead9ec;margin-top:12px}
+.rows{display:grid;gap:12px}
+.rows a,.rows div{display:flex;flex-direction:column;padding:16px 18px;border-radius:16px;background:rgba(0,0,0,.22);text-decoration:none}
+.rows small{color:#e8cbe3;font-size:13px}
+.rows b{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+@media(max-width:760px){.contact .box{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer .wrap a{text-decoration:none}
+footer .wrap a:hover{color:var(--ink)}
+footer .copy{margin-right:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.smoke{animation:none!important}}
+.smoke{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(18px,-10px)}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Principal">
+    <a class="logo" href="#inicio">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#f3c14f"/><path d="M6 25 L13 12 L17 18 L21 10 L28 25 Z" fill="#2a1338"/><circle cx="24" cy="9" r="2.2" fill="#e5487f"/></svg>
+      <span><b>GUATE STORE</b> <small>LLC</small></span>
+    </a>
+    <div class="links">
+      <a href="#jmix">JMIX</a>
+      <a href="#productos"><span class="es">Productos</span><span class="en">Products</span></a>
+      <a href="#nosotros"><span class="es">Nosotros</span><span class="en">About</span></a>
+      <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+    </div>
+    <button class="lang" id="langBtn" type="button" aria-label="Cambiar idioma / Change language"><span class="es">EN</span><span class="en">ES</span></button>
+  </nav>
+</header>
+
+<main id="inicio">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1><span class="es">Hacemos JMIX, la app para separar, practicar y aprender música</span><span class="en">We make JMIX, the app to split, practice and learn music</span></h1>
+      <p class="lead"><span class="es">GUATE STORE LLC es una compañía de Brooklyn, Nueva York, con raíces en Guatemala. Creamos apps de música y vendemos productos en Amazon.</span><span class="en">GUATE STORE LLC is a company in Brooklyn, New York, with roots in Guatemala. We build music apps and sell products on Amazon.</span></p>
+      <div class="cta">
+        <a class="btn main" href="#jmix"><span class="es">Conoce JMIX</span><span class="en">Discover JMIX</span></a>
+        <a class="btn ghost" href="#contacto"><span class="es">Contáctanos</span><span class="en">Contact us</span></a>
+      </div>
+      <div class="facts">
+        <span><b>Brooklyn, NY</b></span>
+        <span><span class="es">Fundada en</span><span class="en">Founded in</span> <b>2025</b></span>
+        <span><b>iPhone · Android · <span class="es">computadora</span><span class="en">computer</span></b></span>
+      </div>
+    </div>
+
+    <div class="art">
+      <svg viewBox="0 0 600 520" role="img" aria-label="Volcanes de Guatemala al atardecer detrás de un teléfono con la app JMIX mostrando pistas de colores">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1240"/><stop offset=".55" stop-color="#b23a6b"/><stop offset="1" stop-color="#f6a35c"/></linearGradient>
+          <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe6a3"/><stop offset=".45" stop-color="#f3c14f" stop-opacity=".9"/><stop offset="1" stop-color="#f3c14f" stop-opacity="0"/></radialGradient>
+          <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2a62"/><stop offset="1" stop-color="#1f0f2b"/></linearGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1d26"/><stop offset="1" stop-color="#0b0c11"/></linearGradient>
+          <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9d3dc"/><stop offset=".5" stop-color="#6d6672"/><stop offset="1" stop-color="#2a2530"/></linearGradient>
+        </defs>
+        <rect width="600" height="520" fill="url(#sky)"/>
+        <circle cx="210" cy="300" r="120" fill="url(#sun)"/>
+        <circle cx="210" cy="300" r="46" fill="#ffd879"/>
+        <g opacity=".5" fill="#ffd2b0"><circle cx="70" cy="70" r="1.6"/><circle cx="150" cy="40" r="1.2"/><circle cx="420" cy="58" r="1.4"/><circle cx="520" cy="96" r="1.1"/><circle cx="300" cy="30" r="1"/></g>
+        <!-- volcán lejano (Acatenango) -->
+        <path d="M-10 360 Q 80 300 150 250 Q 175 232 200 250 Q 290 310 380 362 Z" fill="#9b5a8f" opacity=".75"/>
+        <!-- humo del Fuego -->
+        <g class="smoke" fill="#f3d9e3" opacity=".55"><ellipse cx="402" cy="168" rx="26" ry="13"/><ellipse cx="428" cy="150" rx="22" ry="11"/><ellipse cx="452" cy="134" rx="16" ry="8"/></g>
+        <!-- volcán medio (Fuego) -->
+        <path d="M170 380 Q 300 270 380 206 Q 395 194 410 206 Q 500 280 620 370 L620 400 L170 400 Z" fill="#6b2f6b"/>
+        <path d="M395 200 Q 430 240 470 300 Q 430 262 392 214 Z" fill="#8c4a86" opacity=".7"/>
+        <!-- volcán cercano (Agua) -->
+        <path d="M-20 420 Q 70 330 140 286 Q 160 274 180 288 Q 270 350 360 430 Z" fill="#4a1f55"/>
+        <path d="M150 280 Q 120 320 90 370 Q 130 330 160 292 Z" fill="#6a3477" opacity=".75"/>
+        <!-- lago -->
+        <rect y="398" width="600" height="122" fill="url(#lake)"/>
+        <g stroke="#f6a35c" stroke-linecap="round" opacity=".55"><path d="M150 420 H270" stroke-width="4"/><path d="M170 440 H250" stroke-width="3"/><path d="M185 458 H235" stroke-width="2"/></g>
+        <g stroke="#ffffff" stroke-opacity=".12" stroke-width="2"><path d="M30 470 H110"/><path d="M330 480 H420"/><path d="M60 500 H160"/></g>
+        <!-- sombra del teléfono -->
+        <ellipse cx="452" cy="492" rx="112" ry="14" fill="#12081a" opacity=".55"/>
+        <!-- teléfono -->
+        <g transform="rotate(-6 450 300)">
+          <rect x="356" y="96" width="196" height="392" rx="34" fill="url(#rim)"/>
+          <rect x="362" y="102" width="184" height="380" rx="29" fill="url(#glass)"/>
+          <rect x="420" y="112" width="68" height="18" rx="9" fill="#000"/>
+          <text x="380" y="160" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" fill="#f3c14f">JMIX</text>
+          <text x="380" y="180" font-family="Inter,Arial,sans-serif" font-size="10.5" fill="#a9a2b3">Mi canción · 3:58</text>
+          <g id="stems"></g>
+          <rect x="380" y="438" width="148" height="28" rx="14" fill="#f3c14f"/>
+          <path d="M447 445 L447 459 L459 452 Z" fill="#22122e"/>
+          <path d="M370 110 Q 380 104 395 104" stroke="#fff" stroke-opacity=".25" stroke-width="2" fill="none"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band jmix" id="jmix">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="tag"><span class="es">Nuestra app</span><span class="en">Our app</span></span>
+        <h2><span class="es">JMIX: toda la música en tus manos</span><span class="en">JMIX: all your music in your hands</span></h2>
+      </div>
+      <p><span class="es">Separa cualquier canción en sus instrumentos, cambia el tono y la velocidad, lee la partitura y aprende a tocar. Para músicos de iglesia, estudiantes, maestros y productores.</span><span class="en">Split any song into its instruments, change key and speed, read the sheet music and learn to play. For church musicians, students, teachers and producers.</span></p>
+    </div>
+    <div class="feats" id="feats"></div>
+    <div class="soon">
+      <span class="tag" style="margin:0"><span class="es">Muy pronto</span><span class="en">Coming soon</span></span>
+      <span><span class="es">En el <b>App Store</b> y <b>Google Play</b>, y en la computadora desde el navegador.</span><span class="en">On the <b>App Store</b> and <b>Google Play</b>, and on your computer in the browser.</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="band nums" aria-label="JMIX en números">
+  <div class="wrap">
+    <div><strong>7</strong><span class="es">pistas: voz, batería, bajo, guitarra, piano, vientos y otros</span><span class="en">tracks: vocals, drums, bass, guitar, piano, winds and other</span></div>
+    <div><strong>16</strong><span class="es">instrumentos para aprender con digitaciones animadas</span><span class="en">instruments to learn with animated fingerings</span></div>
+    <div><strong>24</strong><span class="es">tonalidades con sus acordes y círculos</span><span class="en">keys with their chords and progressions</span></div>
+    <div><strong>10</strong><span class="es">idiomas, incluido el español</span><span class="en">languages, including Spanish and English</span></div>
+  </div>
+</section>
+
+<section class="band" id="productos">
+  <div class="wrap two">
+    <div>
+      <span class="tag"><span class="es">Productos</span><span class="en">Products</span></span>
+      <h2><span class="es">También vendemos en Amazon</span><span class="en">We also sell on Amazon</span></h2>
+      <p><span class="es">Productos útiles y bien hechos, enviados por Amazon a todo Estados Unidos.</span><span class="en">Useful, well-made products, shipped by Amazon across the United States.</span></p>
+      <ul class="list">
+        <li><span><span class="es"><b>Libro de visitas conmemorativo</b> marca GUATE STORE, para servicios funerarios y homenajes.</span><span class="en"><b>Memorial guest book</b> by GUATE STORE, for funeral services and celebrations of life.</span></span></li>
+        <li><span><span class="es"><b>Nuevos productos</b> en camino, siempre con la misma calidad.</span><span class="en"><b>New products</b> on the way, with the same quality.</span></span></li>
+      </ul>
+    </div>
+    <svg viewBox="0 0 420 300" role="img" aria-label="Libro de visitas abierto con una pluma">
+      <rect x="0" y="0" width="420" height="300" rx="26" fill="#2b1a3b"/>
+      <ellipse cx="210" cy="252" rx="150" ry="16" fill="#12081a" opacity=".5"/>
+      <path d="M70 80 Q 140 64 210 82 L210 240 Q 140 222 70 238 Z" fill="#f8f0e7"/>
+      <path d="M350 80 Q 280 64 210 82 L210 240 Q 280 222 350 238 Z" fill="#eadfd2"/>
+      <path d="M62 86 L62 246 Q 140 228 210 248 Q 280 228 358 246 L358 86" fill="none" stroke="#3a1846" stroke-width="8" stroke-linejoin="round"/>
+      <g stroke="#c9b4a6" stroke-width="2"><path d="M92 112 H190"/><path d="M92 136 H190"/><path d="M92 160 H190"/><path d="M92 184 H170"/><path d="M230 112 H328"/><path d="M230 136 H328"/><path d="M230 160 H300"/></g>
+      <text x="141" y="100" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="13" fill="#5b1f4f">In loving memory</text>
+      <path d="M300 214 L372 128" stroke="#f3c14f" stroke-width="8" stroke-linecap="round"/>
+      <path d="M296 220 L304 206 L310 212 Z" fill="#3a1846"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band about" id="nosotros">
+  <div class="wrap two">
+    <div>
+      <span class="tag"><span class="es">Nosotros</span><span class="en">About us</span></span>
+      <h2><span class="es">Hecho en Brooklyn, con corazón chapín</span><span class="en">Made in Brooklyn, with a Guatemalan heart</span></h2>
+      <p><span class="es">GUATE STORE LLC nació en 2025 en Brooklyn, Nueva York. Somos músicos y emprendedores guatemaltecos: hacemos las herramientas que nosotros mismos queríamos para practicar, tocar en la iglesia y producir música.</span><span class="en">GUATE STORE LLC was founded in 2025 in Brooklyn, New York. We are Guatemalan musicians and entrepreneurs, building the tools we wanted ourselves to practice, play at church and produce music.</span></p>
+    </div>
+    <div>
+      <p class="quote"><span class="es">«Que cualquier persona pueda sacar la pista de su canción favorita, ver la partitura y aprender a tocarla, en su propio idioma.»</span><span class="en">“Anyone should be able to take the backing track of their favorite song, see the sheet music and learn to play it, in their own language.”</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap box">
+    <div>
+      <h2><span class="es">Hablemos</span><span class="en">Get in touch</span></h2>
+      <p><span class="es">Soporte de JMIX, ventas al por mayor o cualquier pregunta. Te respondemos en español o inglés.</span><span class="en">JMIX support, wholesale or any question. We answer in Spanish or English.</span></p>
+    </div>
+    <div class="rows">
+      <a href="mailto:contacto@guatestoreusa.com"><small><span class="es">Correo</span><span class="en">Email</span></small><b>contacto@guatestoreusa.com</b></a>
+      <div><small><span class="es">Dirección</span><span class="en">Location</span></small><b>Brooklyn, New York, USA</b></div>
+      <div><small><span class="es">Compañía</span><span class="en">Company</span></small><b>GUATE STORE LLC</b></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span class="copy">© 2026 GUATE STORE LLC · Brooklyn, NY</span>
+    <a href="privacidad.html"><span class="es">Privacidad</span><span class="en">Privacy</span></a>
+    <a href="terminos.html"><span class="es">Términos</span><span class="en">Terms</span></a>
+    <a href="#contacto"><span class="es">Soporte</span><span class="en">Support</span></a>
+  </div>
+</footer>
+
+<script>
+{
+  const html = document.documentElement;
+  const setLang = v => {
+    html.classList.toggle('en', v === 'en');
+    html.lang = v;
+    try { localStorage.setItem('gs-lang', v); } catch (e) {}
+  };
+  let saved = null;
+  try { saved = localStorage.getItem('gs-lang'); } catch (e) {}
+  setLang(saved || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en'));
+  document.getElementById('langBtn').addEventListener('click', () => setLang(html.classList.contains('en') ? 'es' : 'en'));
+
+  // Pistas en el teléfono
+  const stems = [['Voz','#ff4f7b'],['Batería','#ffb020'],['Bajo','#3fb6ff'],['Guitarra','#5ee08a'],['Piano','#b48cff'],['Vientos','#2bd9c5']];
+  let seed = 7;
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  document.getElementById('stems').innerHTML = stems.map(([name, color], i) => {
+    const y = 198 + i * 39;
+    let bars = '';
+    for (let k = 0; k < 24; k++) {
+      const h = 4 + rnd() * 18;
+      bars += `<rect x="${380 + k * 6.2}" y="${y + 22 - h / 2}" width="3.6" height="${h.toFixed(1)}" rx="1.8" fill="${color}" opacity="${i === 0 ? 1 : .85}"/>`;
+    }
+    return `<text x="380" y="${y + 6}" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="600" fill="#e8e3ee">${name}</text>${bars}`;
+  }).join('');
+
+  // Funciones de JMIX
+  const feats = [
+    ['Separa pistas con IA', 'Split tracks with AI', 'Quita la voz o cualquier instrumento. También saca los vientos (sax, trompeta) aparte.', 'Remove the vocals or any instrument, and pull out the winds (sax, trumpet) on their own.', 'stems'],
+    ['Tono y velocidad', 'Key and speed', 'Cambia la tonalidad y el tempo sin perder calidad, con metrónomo y afinador.', 'Change the key and tempo without losing quality, with metronome and tuner.', 'speed'],
+    ['Partituras', 'Sheet music', 'Partitura de la melodía para 10 instrumentos, y escáner de partituras con la cámara.', 'Melody sheet music for 10 instruments, plus a camera sheet-music scanner.', 'score'],
+    ['Aprende 16 instrumentos', 'Learn 16 instruments', 'Escalas y lecciones con digitaciones animadas: sax, trompeta, piano, guitarra, violín y más.', 'Scales and lessons with animated fingerings: sax, trumpet, piano, guitar, violin and more.', 'learn'],
+    ['Acordes y círculos', 'Chords and progressions', 'Todos los acordes para cada instrumento y los círculos de las 24 tonalidades, para tocarlos en 16 tiempos.', 'Every chord for each instrument and progressions in all 24 keys, played over 16 beats.', 'chords'],
+    ['Plugin para tu estudio', 'Plugin for your studio', 'JMIX en VST3 y AU para separar canciones dentro de FL Studio y Cubase.', 'JMIX as VST3 and AU to split songs inside FL Studio and Cubase.', 'plug']
+  ];
+  const icons = {
+    stems: '<path d="M6 10h20M6 16h14M6 22h18" stroke="#ff4f7b" stroke-width="3" stroke-linecap="round"/>',
+    speed: '<circle cx="16" cy="17" r="10" fill="none" stroke="#3fb6ff" stroke-width="3"/><path d="M16 17l5-6" stroke="#f3c14f" stroke-width="3" stroke-linecap="round"/>',
+    score: '<path d="M5 9h22M5 14h22M5 19h22" stroke="#cdbbd3" stroke-width="1.5"/><ellipse cx="12" cy="20" rx="3.4" ry="2.6" fill="#f3c14f"/><path d="M15 20V8" stroke="#f3c14f" stroke-width="2"/>',
+    learn: '<rect x="11" y="4" width="10" height="24" rx="5" fill="none" stroke="#2bd9c5" stroke-width="3"/><circle cx="16" cy="11" r="2" fill="#2bd9c5"/><circle cx="16" cy="18" r="2" fill="#2bd9c5"/>',
+    chords: '<rect x="6" y="6" width="20" height="20" rx="3" fill="none" stroke="#5ee08a" stroke-width="2"/><path d="M12 6v20M18 6v20M6 13h20M6 20h20" stroke="#5ee08a" stroke-width="1.2"/><circle cx="15" cy="16.5" r="2.4" fill="#f3c14f"/>',
+    plug: '<rect x="5" y="8" width="22" height="16" rx="3" fill="none" stroke="#b48cff" stroke-width="3"/><path d="M10 19v-5M14 19v-3M18 19v-6M22 19v-2" stroke="#f3c14f" stroke-width="2.4" stroke-linecap="round"/>'
+  };
+  const chip = '<div class="chips"><span style="background:#ff4f7b">Voz</span><span style="background:#ffb020">Batería</span><span style="background:#3fb6ff">Bajo</span><span style="background:#2bd9c5">Vientos</span></div>';
+  document.getElementById('feats').innerHTML = feats.map(([tEs, tEn, dEs, dEn, ic]) =>
+    `<article class="feat"><div class="ico"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">${icons[ic]}</svg></div>` +
+    `<h3><span class="es">${tEs}</span><span class="en">${tEn}</span></h3>` +
+    `<p><span class="es">${dEs}</span><span class="en">${dEn}</span></p>${ic === 'stems' ? '<div style="margin-top:14px">' + chip + '</div>' : ''}</article>`
+  ).join('');
+}
+</script>
+</body>
+</html>
